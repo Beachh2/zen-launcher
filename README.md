@@ -1,34 +1,70 @@
-# Zen Launcher
+![Zen Launcher](img/cover.jpg)
 
-A fast, lightweight and secure launcher for **Minecraft: Java Edition** on Windows, built with Rust and Tauri.
+**English** · [Türkçe](README.tr.md)
 
-> Zen is in active development. Downloads will be published on the [Releases](../../releases) page of this repository.
+Zen Launcher keeps your Minecraft: Java Edition versions, mods, worlds, servers and skins in one Windows app. It is built with Rust and Tauri.
+
+[Website](https://zenlauncher.net) · [Privacy](https://zenlauncher.net/gizlilik) · [Report a problem](../../issues/new/choose)
+
+> [!NOTE]
+> Zen has not been released yet. The first version will be available on the Microsoft Store and on this repository's [Releases](../../releases) page. To be notified, choose **Watch → Custom → Releases** above.
 
 ## Features
 
-- **Official Microsoft sign-in.** Sign-in happens on Microsoft's own page (microsoft.com/link) using the device code flow, so Zen never sees your password.
-- **Ownership is always verified.** You can't play without a Microsoft account that owns Minecraft: Java Edition. Offline play is only available for accounts that have already signed in online.
-- **Installations.** You can keep separate installations for any Minecraft version with Fabric, Quilt, Forge or NeoForge.
-- **Mods and modpacks.** Search, install and update mods, resource packs, shaders, data packs and modpacks from Modrinth.
-- **Verified downloads.** Every game file and mod is checked against its published hash before it is written to disk.
-- **Worlds and backups.** You can back up, restore and manage worlds, and browse screenshots.
-- **Skins.** You can change your skin and preview it in 3D.
-- **Servers.** You can save servers and see live ping and player counts.
-- **Crash help.** Common crash causes (memory, Java version, missing or incompatible mods, graphics drivers) are explained in plain language.
-- **Performance.** Zen picks RAM and JVM settings for you, and the launcher steps aside while you play.
-- **16 languages.**
+### Every instance stays separate
 
-## Privacy and security
+Each instance has its own version, mods and worlds, so breaking one leaves the others untouched. Vanilla, Fabric, Quilt, Forge and NeoForge are supported. You can import instances from Prism Launcher, PolyMC, CurseForge and the official launcher, or open an `.mrpack` file.
 
-- Your refresh token is stored encrypted in Windows Credential Manager. Your Minecraft access token is kept in memory only and never reaches the UI.
-- No analytics or tracking.
-- Launcher updates are signed, and each update is verified before it is installed.
+![Instances page with five example instances](img/installations.webp)
+
+### Mods and modpacks from Modrinth and CurseForge
+
+Search both catalogues inside the launcher. Zen picks the file that matches your instance and installs mods, modpacks, resource packs, shaders and data packs.
+
+![Modpack search results](img/modpacks.webp)
+
+### Crashes explained in plain language
+
+Zen recognises common causes such as low memory, the wrong Java version, a missing or incompatible mod, or a graphics driver fault, and tells you what to try next.
+
+![Game log with a crash explanation at the top](img/crash-help.webp)
+
+### Servers and skins
+
+See player counts and ping before you join, then connect straight from the launcher. Keep your skins in a library and preview them in 3D before you wear them.
+
+| Servers | Skins |
+| --- | --- |
+| ![Servers page](img/servers.webp) | ![Skin library with a 3D preview](img/skins.webp) |
+
+### Also included
+
+- World backups and restore, plus a screenshot gallery
+- Memory and Java settings chosen for your computer, which you can change
+- Interface in 16 languages
+
+## Security and privacy
+
+- **Sign-in:** you sign in on Microsoft's own page. Zen never sees your password.
+- **Session:** your session key is stored encrypted in Windows Credential Manager, only on your computer.
+- **Downloads:** game files and mods from Modrinth and CurseForge are checked against their published hashes.
+- **Tracking:** there are no ads and no analytics. A problem report is sent only when you press Send.
+
+Read the full [privacy policy](https://zenlauncher.net/gizlilik).
 
 ## Requirements
 
-- Windows 10 or 11 (64-bit)
+- Windows 10 or 11, 64-bit
 - A Microsoft account that owns Minecraft: Java Edition
 
-## Disclaimer
+macOS and Linux versions are planned.
 
-Zen Launcher is not an official Minecraft product. It is not approved by or associated with Mojang or Microsoft.
+## Feedback
+
+Report bugs and suggest features in [Issues](../../issues). For security problems or anything private, write to [glassbitgamesstudio@gmail.com](mailto:glassbitgamesstudio@gmail.com).
+
+This repository is for releases and feedback. It does not contain the source code.
+
+---
+
+Zen Launcher is not an official Minecraft product. It is not approved by or associated with Mojang or Microsoft. Instances and servers in the screenshots are examples. Modpacks belong to their creators.

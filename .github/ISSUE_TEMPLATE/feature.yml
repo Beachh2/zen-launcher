@@ -1,0 +1,14 @@
+name: Feature request / Öneri
+description: Suggest an improvement / Bir iyileştirme öner
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like Zen to do? / Zen ne yapsın istersin?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would it help you with? / Sana nasıl yardımı olur?

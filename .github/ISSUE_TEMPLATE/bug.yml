@@ -1,0 +1,30 @@
+name: Bug report / Hata bildirimi
+description: Something in Zen does not work / Zen'de bir şey çalışmıyor
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Do not post passwords, tokens or your email address. / Buradaki kayıtlar herkese açıktır. Şifre, giriş anahtarı ya da e-posta adresi yazma."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / Ne oldu?
+      description: Include the steps that lead to the problem. / Soruna yol açan adımları da yaz.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Zen version / Zen sürümü
+      description: Settings → About / Ayarlar → Hakkında
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Minecraft version and loader / Minecraft sürümü ve yükleyici
+      placeholder: 1.21.4, Fabric
+  - type: textarea
+    id: log
+    attributes:
+      label: Game log or screenshot / Oyun kaydı ya da ekran görüntüsü
