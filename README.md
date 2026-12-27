@@ -2,12 +2,31 @@
 
 **English** · [Türkçe](README.tr.md)
 
-Zen Launcher keeps your Minecraft: Java Edition versions, mods, worlds, servers and skins in one Windows app. It is built with Rust and Tauri.
+Zen Launcher keeps your Minecraft: Java Edition versions, mods, worlds, servers and skins in one app for Windows and Linux. It is built with Rust and Tauri.
 
 [Website](https://zenlauncher.net) · [Privacy](https://zenlauncher.net/gizlilik) · [Report a problem](../../issues/new/choose)
 
-> [!NOTE]
-> Zen has not been released yet. The first version will be available on the Microsoft Store and on this repository's [Releases](../../releases) page. To be notified, choose **Watch → Custom → Releases** above.
+## Download
+
+| System | File |
+| --- | --- |
+| Windows 10 and 11 | `Zen_…_x64-setup.exe` |
+| Linux, most distributions | `Zen_…_amd64.AppImage` |
+| Ubuntu, Debian, Mint | `Zen_…_amd64.deb` |
+
+**[Get the latest version](../../releases/latest)**. Zen tells you when a new version is out and updates itself after you confirm.
+
+### Windows shows a blue SmartScreen warning
+
+The installer does not have a paid code-signing certificate yet, so Windows does not recognise its publisher. If you downloaded it from this page and want to continue, choose **More info**, then **Run anyway**.
+
+<img src="img/smartscreen.webp" width="400" alt="Windows SmartScreen warning in Turkish, with the Run anyway button outlined">
+
+The screenshot is from a Turkish version of Windows; the outlined button is **Run anyway**. If you would rather not do this, wait for the Microsoft Store version. It is under review and will be linked here once it is out.
+
+### Starting the AppImage on Linux
+
+Right-click the file, open **Properties**, allow it to run as a program, then double-click it. Linux support is new, so please [report](../../issues/new/choose) anything that does not work.
 
 ## Features
 
@@ -46,7 +65,7 @@ See player counts and ping before you join, then connect straight from the launc
 ## Security and privacy
 
 - **Sign-in:** you sign in on Microsoft's own page. Zen never sees your password.
-- **Session:** your session key is stored encrypted in Windows Credential Manager, only on your computer.
+- **Session:** your session key is stored only on your computer, in Windows Credential Manager or in GNOME Keyring or KWallet on Linux.
 - **Downloads:** game files and mods from Modrinth and CurseForge are checked against their published hashes.
 - **Tracking:** there are no ads and no analytics. A problem report is sent only when you press Send.
 
@@ -54,10 +73,11 @@ Read the full [privacy policy](https://zenlauncher.net/gizlilik).
 
 ## Requirements
 
-- Windows 10 or 11, 64-bit
+- 64-bit Windows 10 or 11, or 64-bit Linux (Ubuntu 22.04 or newer, or similar)
+- On Linux, GNOME Keyring or KWallet to stay signed in
 - A Microsoft account that owns Minecraft: Java Edition
 
-macOS and Linux versions are planned.
+A macOS version is planned.
 
 ## Feedback
 

@@ -2,12 +2,31 @@
 
 [English](README.md) · **Türkçe**
 
-Zen Launcher, Minecraft: Java Edition sürümlerini, modlarını, dünyalarını, sunucularını ve skinlerini tek bir Windows uygulamasında toplar. Rust ve Tauri ile yazıldı.
+Zen Launcher, Minecraft: Java Edition sürümlerini, modlarını, dünyalarını, sunucularını ve skinlerini tek bir uygulamada toplar. Windows ve Linux'ta çalışır. Rust ve Tauri ile yazıldı.
 
 [Site](https://zenlauncher.net) · [Gizlilik](https://zenlauncher.net/gizlilik) · [Sorun bildir](../../issues/new/choose)
 
-> [!NOTE]
-> Zen henüz yayınlanmadı. İlk sürüm Microsoft Store'da ve bu deponun [Releases](../../releases) sayfasında yayınlanacak. Haberdar olmak için yukarıdan **Watch → Custom → Releases** seçeneğini işaretle.
+## İndir
+
+| Sistem | Dosya |
+| --- | --- |
+| Windows 10 ve 11 | `Zen_…_x64-setup.exe` |
+| Linux, çoğu dağıtım | `Zen_…_amd64.AppImage` |
+| Ubuntu, Debian, Mint | `Zen_…_amd64.deb` |
+
+**[Son sürümü indir](../../releases/latest)**. Yeni sürüm çıkınca Zen haber verir, sen onaylayınca kendini günceller.
+
+### Windows mavi bir SmartScreen uyarısı gösteriyor
+
+Kurulum dosyasının henüz ücretli bir kod imzası sertifikası yok, bu yüzden Windows yayıncıyı tanımıyor. Dosyayı bu sayfadan indirdiysen ve devam etmek istiyorsan **Ek bilgi**'ye, sonra **Yine de çalıştır**'a bas.
+
+<img src="img/smartscreen.webp" width="400" alt="Windows SmartScreen uyarısı, Yine de çalıştır düğmesi işaretli">
+
+Bunu yapmak istemiyorsan Microsoft Store sürümünü bekleyebilirsin. Şu an incelemede, yayınlanınca bağlantısını buraya koyacağız.
+
+### Linux'ta AppImage'ı açmak
+
+Dosyaya sağ tıkla, **Özellikler**'den program olarak çalışmasına izin ver, sonra çift tıkla. Linux desteği yeni; çalışmayan bir şey görürsen [bize bildir](../../issues/new/choose).
 
 ## Özellikler
 
@@ -46,7 +65,7 @@ Oyuncu sayısını ve gecikmeyi girmeden görür, launcher'dan doğrudan bağlan
 ## Güvenlik ve gizlilik
 
 - **Giriş:** Microsoft'un kendi sayfasında yapılır. Zen şifreni görmez.
-- **Oturum:** Oturum anahtarın yalnızca bilgisayarında, Windows Kimlik Bilgisi Yöneticisi'nde şifreli durur.
+- **Oturum:** Oturum anahtarın yalnızca bilgisayarında durur: Windows'ta Kimlik Bilgisi Yöneticisi'nde, Linux'ta GNOME Keyring ya da KWallet'ta.
 - **İndirmeler:** Oyun dosyaları ile Modrinth ve CurseForge'dan inen modlar, yayınlanan özetleriyle karşılaştırılır.
 - **İzleme:** Reklam ve kullanım ölçümü yoktur. Sorun raporu yalnızca sen Gönder'e basınca iletilir.
 
@@ -54,10 +73,11 @@ Oyuncu sayısını ve gecikmeyi girmeden görür, launcher'dan doğrudan bağlan
 
 ## Gerekenler
 
-- 64 bit Windows 10 ya da 11
+- 64 bit Windows 10 ya da 11, ya da 64 bit Linux (Ubuntu 22.04 ve sonrası ya da benzeri)
+- Linux'ta oturumun açık kalması için GNOME Keyring ya da KWallet
 - Minecraft: Java Edition'a sahip bir Microsoft hesabı
 
-macOS ve Linux sürümleri planlanıyor.
+macOS sürümü planlanıyor.
 
 ## Geri bildirim
 
