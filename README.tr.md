@@ -1,4 +1,4 @@
-![Zen Launcher](img/cover.jpg)
+![Zen Launcher](img/zen-launcher-cover.jpg)
 
 [English](README.md) · **Türkçe**
 
