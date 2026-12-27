@@ -67,7 +67,7 @@ Oyuncu sayısını ve gecikmeyi girmeden görür, launcher'dan doğrudan bağlan
 - **Giriş:** Microsoft'un kendi sayfasında yapılır. Zen şifreni görmez.
 - **Oturum:** Oturum anahtarın yalnızca bilgisayarında durur: Windows'ta Kimlik Bilgisi Yöneticisi'nde, Linux'ta GNOME Keyring ya da KWallet'ta.
 - **İndirmeler:** Oyun dosyaları ile Modrinth ve CurseForge'dan inen modlar, yayınlanan özetleriyle karşılaştırılır.
-- **İzleme:** Reklam ve kullanım ölçümü yoktur. Sorun raporu yalnızca sen Gönder'e basınca iletilir.
+- **İzleme:** Reklam ve kimliğini gösteren bir izleme yoktur. Zen günde bir kez açıldığını yalnızca sürümü ve işletim sisteminle bildirir; ülkelere göre günlük toplamlar tutulur, IP adresi saklanmaz. Sorun raporu yalnızca sen Gönder'e basınca iletilir.
 
 [Gizlilik metninin](https://zenlauncher.net/gizlilik) tamamını okuyabilirsin.
 

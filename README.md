@@ -67,7 +67,7 @@ See player counts and ping before you join, then connect straight from the launc
 - **Sign-in:** you sign in on Microsoft's own page. Zen never sees your password.
 - **Session:** your session key is stored only on your computer, in Windows Credential Manager or in GNOME Keyring or KWallet on Linux.
 - **Downloads:** game files and mods from Modrinth and CurseForge are checked against their published hashes.
-- **Tracking:** there are no ads and no analytics. A problem report is sent only when you press Send.
+- **Tracking:** there are no ads and nothing that identifies you. Once a day Zen reports that it was opened, with only its version and your operating system; we keep daily totals by country and do not store IP addresses. A problem report is sent only when you press Send.
 
 Read the full [privacy policy](https://zenlauncher.net/gizlilik).
 
