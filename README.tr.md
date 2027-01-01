@@ -22,7 +22,7 @@ Kurulum dosyasının henüz ücretli bir kod imzası sertifikası yok, bu yüzde
 
 <img src="img/smartscreen.webp" width="400" alt="Windows SmartScreen uyarısı, Yine de çalıştır düğmesi işaretli">
 
-Bunu yapmak istemiyorsan Microsoft Store sürümünü bekleyebilirsin. Şu an incelemede, yayınlanınca bağlantısını buraya koyacağız.
+Bunu yapmak istemiyorsan Zen'i [Microsoft Store](https://apps.microsoft.com/detail/9N3JKF240DD6)'dan kur, orada bu uyarı çıkmaz.
 
 ### Linux'ta AppImage'ı açmak
 
@@ -67,7 +67,7 @@ Oyuncu sayısını ve gecikmeyi girmeden görür, launcher'dan doğrudan bağlan
 - **Giriş:** Microsoft'un kendi sayfasında yapılır. Zen şifreni görmez.
 - **Oturum:** Oturum anahtarın yalnızca bilgisayarında durur: Windows'ta Kimlik Bilgisi Yöneticisi'nde, Linux'ta GNOME Keyring ya da KWallet'ta.
 - **İndirmeler:** Oyun dosyaları ile Modrinth ve CurseForge'dan inen modlar, yayınlanan özetleriyle karşılaştırılır.
-- **İzleme:** Reklam ve kimliğini gösteren bir izleme yoktur. Zen günde bir kez açıldığını yalnızca sürümü ve işletim sisteminle bildirir; ülkelere göre günlük toplamlar tutulur, IP adresi saklanmaz. Sorun raporu yalnızca sen Gönder'e basınca iletilir.
+- **İzleme:** Reklam ve kimliğini gösteren bir izleme yoktur. Zen günde bir kez açıldığını yalnızca sürümü ve işletim sisteminle bildirir; ülkelere göre günlük toplamlar tutulur, IP adresi saklanmaz. Microsoft Store sürümü bunu göndermez. Sorun raporu yalnızca sen Gönder'e basınca iletilir.
 
 [Gizlilik metninin](https://zenlauncher.net/gizlilik) tamamını okuyabilirsin.
 

@@ -22,7 +22,7 @@ The installer does not have a paid code-signing certificate yet, so Windows does
 
 <img src="img/smartscreen.webp" width="400" alt="Windows SmartScreen warning in Turkish, with the Run anyway button outlined">
 
-The screenshot is from a Turkish version of Windows; the outlined button is **Run anyway**. If you would rather not do this, wait for the Microsoft Store version. It is under review and will be linked here once it is out.
+The screenshot is from a Turkish version of Windows; the outlined button is **Run anyway**. If you would rather not do this, install Zen from the [Microsoft Store](https://apps.microsoft.com/detail/9N3JKF240DD6). The warning does not appear there.
 
 ### Starting the AppImage on Linux
 
@@ -67,7 +67,7 @@ See player counts and ping before you join, then connect straight from the launc
 - **Sign-in:** you sign in on Microsoft's own page. Zen never sees your password.
 - **Session:** your session key is stored only on your computer, in Windows Credential Manager or in GNOME Keyring or KWallet on Linux.
 - **Downloads:** game files and mods from Modrinth and CurseForge are checked against their published hashes.
-- **Tracking:** there are no ads and nothing that identifies you. Once a day Zen reports that it was opened, with only its version and your operating system; we keep daily totals by country and do not store IP addresses. A problem report is sent only when you press Send.
+- **Tracking:** there are no ads and nothing that identifies you. Once a day Zen reports that it was opened, with only its version and your operating system; we keep daily totals by country and do not store IP addresses. The Microsoft Store version does not send this. A problem report is sent only when you press Send.
 
 Read the full [privacy policy](https://zenlauncher.net/gizlilik).
 
